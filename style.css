@@ -1,0 +1,144 @@
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    max-width: 800px;
+    margin: auto;
+    padding: 40px 20px;
+    background-color: #f9fafc;
+    color: #333;
+  }
+
+  h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+  }
+
+  input, button {
+    padding: 5px;
+    margin: 6px 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+  }
+
+  input:focus {
+    outline: none;
+    border-color: #3498db;
+  }
+
+  button {
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+
+  button:hover {
+    background-color: #2980b9;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  li {
+    background: #ffffff;
+    margin-bottom: 15px;
+    padding:0px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  li span {
+    flex: 1 1 60%;
+    font-size: 15px;
+    color: #2c3e50;
+    line-height: 1.6;
+  }
+
+  .actions {
+    display: flex;
+    flex-direction: row
+    align-items: flex-end;
+  }
+
+  .actions button {
+    margin-top: 20px;
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+
+  /* Modal stil */
+  .modal {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+
+  .modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 420px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  .modal-content h3 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #2c3e50;
+  }
+
+  .modal-content input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+
+  .modal-content button {
+    width: 100%;
+    margin-top: 5px;
+    font-size: 15px;
+  }
+
+  .title {
+    margin-right: 10px;
+    color: #555;
+    font-family: monospace;
+    font-size: 14px;
+    margin-top: 25px;
+  }
+
+  .flex{
+    display: flex;
+    flex-direction: row !important
+  }
+
+  h5{
+    padding: 4px 6px;
+    width: 34%;
+    border: 1px solid;
+    margin-left: 32px;
+    margin-top: 20px;
+    color: #988282;
+    font-family: monospace;
+    border-radius: 4px;
+  }

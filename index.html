@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>📝 Task Manager</h2>
+
+  <input type="text" id="taskInput" placeholder="Yeni task yaz..." />
+  <input type="datetime-local" id="startDate" />
+  <input type="datetime-local" id="dueDate" />
+  <button id="addBtn">Əlavə et</button>
+
+  <ul id="taskList"></ul>
+
+  <!-- Modal -->
+  <div class="modal" id="editModal">
+    <div class="modal-content">
+      <h3>🖊️ Task yenile</h3>
+      <input type="text" id="editName" />
+      <input type="datetime-local" id="editStart" />
+      <input type="datetime-local" id="editDue" />
+      <button id="saveBtn">Yadda saxla</button>
+      <button onclick="closeModal()">Bağla</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
