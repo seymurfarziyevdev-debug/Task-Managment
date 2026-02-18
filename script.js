@@ -15,6 +15,21 @@ const saveBtn = document.getElementById("saveBtn");
 
 let currentEditIndex = null; // Hal-hazırda hansı task redaktə olunur?
 
+// date format
+
+function formatDate(dateStr) {
+  const date = new Date(dateStr);
+  return date.toLocaleString("en-US", {
+    month: "2-digit",
+    day: "2-digit",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: true
+  });
+}
+
+
 // Siyahını göstər
 function showTasks() {
   taskList.innerHTML = "";
@@ -26,8 +41,10 @@ function showTasks() {
     span.innerHTML = `
         <div class="flex" style="flex-direction: column;">
             <b class="title">${task.text}</b>
-            <h5>Başlama: ${task.start}</h5>
-            <h5>Bitmə: ${task.due}</h5>
+            <div>
+             <h5 class="strt">Başlama: ${formatDate(task.start)}</h5>
+             <h5 class="end">Bitmə: ${formatDate(task.due)}</h5>
+            </div>
         </div>
     `;
 
