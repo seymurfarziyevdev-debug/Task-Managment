@@ -11,12 +11,14 @@
 
   <h2>📝 Task Manager</h2>
 
-  <input type="text" id="taskInput" placeholder="Yeni task yaz..." />
-  <div class="dflex">
-    <input type="datetime-local" id="startDate" />
-    <input type="datetime-local" id="dueDate" />
+  <div class="headfrm">
+        <input type="textarea" id="taskInput" placeholder="Yeni task yaz..." />
+        <div class="dflex">
+          <input type="datetime-local" id="startDate" />
+          <input type="datetime-local" id="dueDate" />
+        </div>
+        <button id="addBtn">Əlavə et</button>
   </div>
-  <button id="addBtn">Əlavə et</button>
 
   <ul id="taskList"></ul>
 

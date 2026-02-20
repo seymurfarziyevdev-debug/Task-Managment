@@ -39,7 +39,7 @@ function showTasks() {
 
     const span = document.createElement("span");
     span.innerHTML = `
-        <div class="flex" style="flex-direction: column;">
+        <div class="flex" >
             <b class="title">${task.text}</b>
             <div>
              <h5 class="strt">Başlama: ${formatDate(task.start)}</h5>
